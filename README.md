@@ -34,6 +34,9 @@ App 侧能公开申请的都拉满了：Info.plist 加
 `CADisableMinimumFrameDurationOnPhone = true`（解除系统对本 App 的
 最低帧时长压制），WebView 滚动视图按 min=max=preferred=屏幕上限
 （ProMotion 机型 120）申请帧率区间。
+【首次编译修正】`UIScrollView.preferredFrameRateRange` 这个 API 并不存在
+（只有 CADisplayLink 有，且驱动不了 WKWebView 合成），v1.3 那段代码从未
+编译通过，已删除；实际生效的只有 Info.plist 那一项。
 边界：网页内容本身的合成帧率由 WebKit 进程和页面代码决定，App 锁不住；
 系统级「把整机推向 120」是 GlobalRefresh 那个包的悬浮窗方案的活，
 两个包同时开（GR 后台悬浮窗 + 本浏览器前台）效果等价且不用互相移植。
