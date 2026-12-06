@@ -98,7 +98,7 @@
       return o;
     };
     // Also wrap the constructor so `new Intl.DateTimeFormat()` (no explicit
-    // zone) actually formats with Paris time, not just reports it.
+    // zone) actually formats with London time, not just reports it.
     var DTFProxy = function (locales, options) {
       var opts = options ? Object.assign({}, options) : {};
       if (!opts.timeZone) opts.timeZone = TZ;

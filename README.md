@@ -17,7 +17,7 @@
 | 浏览器语言 zh-CN | 18 | `navigator.language/languages` getter |
 | 已装中文字体 | 12 | 劫持 canvas `measureText`：命中屏蔽名单（PingFang SC/TC/HK、微软雅黑/正黑、思源、MiSans、鸿蒙等）时按通用字体量宽；`document.fonts.check` 对名单字体返回 false |
 | Intl 区域 zh-CN | 4 | 同 Intl 覆写 |
-| 时区偏移 UTC+8 | 2 | 覆写 `getTimezoneOffset`，按巴黎真实偏移（含夏令时）算 |
+| 时区偏移 UTC+8 | 2 | 覆写 `getTimezoneOffset`，按伦敦真实偏移（含夏令时）算 |
 | WebRTC 泄露 | 0→0 | 截图里本来就是 0（Safari 不漏），脚本里顺手禁掉 `RTCPeerConnection` 防其他页面 |
 | Emoji Apple 风格 | 1 | 压不掉——真美国 iPhone 也是 Apple 风格，这 1 分检测方自己也标注是弱信号 |
 
